@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0",
+  "syntheticDataOnly": true,
+  "generator": "LEDESEngine",
+  "clean8": {
+    "file": "sample-1998b.txt",
+    "invoiceNumber": "INV-2026-0814",
+    "currency": "USD",
+    "audit": {
+      "lineCount": 8,
+      "errorCount": 0,
+      "warningCount": 0,
+      "isPortalReady": true,
+      "calculatedInvoiceTotal": 5889.5,
+      "feeTotal": 5524.5,
+      "expenseTotal": 365,
+      "totalHours": 14.3
+    },
+    "globalIssues": [],
+    "rowIssues": [
+      {
+        "line": 1,
+        "issues": []
+      },
+      {
+        "line": 2,
+        "issues": []
+      },
+      {
+        "line": 3,
+        "issues": []
+      },
+      {
+        "line": 4,
+        "issues": []
+      },
+      {
+        "line": 5,
+        "issues": []
+      },
+      {
+        "line": 6,
+        "issues": []
+      },
+      {
+        "line": 7,
+        "issues": []
+      },
+      {
+        "line": 8,
+        "issues": []
+      }
+    ]
+  },
+  "rejectedBefore": {
+    "file": "rejected-before.txt",
+    "invoiceNumber": "INV-8830",
+    "currency": "USD",
+    "audit": {
+      "lineCount": 2,
+      "errorCount": 5,
+      "warningCount": 1,
+      "isPortalReady": false,
+      "calculatedInvoiceTotal": 1912.55,
+      "feeTotal": 1912.55,
+      "expenseTotal": 0,
+      "totalHours": 4.5
+    },
+    "globalIssues": [
+      {
+        "severity": "error",
+        "code": "MATH_DRIFT",
+        "message": "Header INVOICE_TOTAL ($1950.00) does not equal sum of line totals ($1912.55)."
+      }
+    ],
+    "rowIssues": [
+      {
+        "line": 1,
+        "issues": [
+          {
+            "severity": "error",
+            "code": "MATH_DRIFT",
+            "message": "Line math mismatch: 2 × $425.00 + $0.00 = $850.00 (found $850.05)."
+          },
+          {
+            "severity": "error",
+            "code": "DATE_FORMAT",
+            "message": "LINE_ITEM_DATE '12/03/2026' is not strict YYYYMMDD."
+          },
+          {
+            "severity": "warning",
+            "code": "BLOCK_BILLING",
+            "message": "Semicolon separates 3 distinct tasks (high risk of insurance carrier block-billing haircut)"
+          }
+        ]
+      },
+      {
+        "line": 2,
+        "issues": [
+          {
+            "severity": "error",
+            "code": "STRUCTURAL",
+            "message": "Original LEDES row missing trailing [] delimiter."
+          },
+          {
+            "severity": "error",
+            "code": "UTBMS_CODE",
+            "message": "Fee line missing UTBMS Task Code (e.g., L110–L530)."
+          }
+        ]
+      }
+    ]
+  },
+  "correctedAfter": {
+    "file": "corrected-after.txt",
+    "invoiceNumber": "INV-8830",
+    "currency": "USD",
+    "audit": {
+      "lineCount": 2,
+      "errorCount": 0,
+      "warningCount": 1,
+      "isPortalReady": true,
+      "calculatedInvoiceTotal": 1912.5,
+      "feeTotal": 1912.5,
+      "expenseTotal": 0,
+      "totalHours": 4.5
+    },
+    "globalIssues": [],
+    "rowIssues": [
+      {
+        "line": 1,
+        "issues": [
+          {
+            "severity": "warning",
+            "code": "BLOCK_BILLING",
+            "message": "Semicolon separates 3 distinct tasks (high risk of insurance carrier block-billing haircut)"
+          }
+        ]
+      },
+      {
+        "line": 2,
+        "issues": []
+      }
+    ],
+    "remainingWarnings": [
+      {
+        "scope": "line",
+        "line": 1,
+        "code": "BLOCK_BILLING",
+        "severity": "warning",
+        "message": "Semicolon separates 3 distinct tasks (high risk of insurance carrier block-billing haircut)"
+      }
+    ]
+  },
+  "notes": [
+    "All sample records are synthetic and fictional.",
+    "sample-98bi.txt uses the 51-column LEDES 98BI V2 legacy dialect (not the 52-field LOC format) and inserts placeholder US addresses for USD.",
+    "sample-xml21.xml is a simplified well-formed XML 2.1 subset and has not been validated against the official LOC XSD.",
+    "autoFixAll fills missing fee task codes with L120 and does not split semicolon block-billed narratives.",
+    "Local checks do not verify client-approved rates, timekeeper registration, or portal-specific Outside Counsel Guidelines."
+  ]
+}
