@@ -32,3 +32,19 @@ If you need to inspect or convert `.xlsx` / `.csv` / `.txt` billing files withou
 ## License
 
 CC0 1.0 Universal (public domain reference sample & documentation).
+
+## Engine-generated static sample pack (2026-12-25)
+
+These files are synthetic and were generated from the live LegalBillConvert `LEDESEngine` plus fictional timesheet rows. They can be opened without JavaScript:
+
+- [`sample-timesheet.xlsx`](./sample-timesheet.xlsx) — filled 8-row synthetic timesheet (`INV-2026-0814`)
+- [`sample-1998b.txt`](./sample-1998b.txt) — 24-column LEDES 1998B, total `5889.50`
+- [`sample-98bi.txt`](./sample-98bi.txt) — 51-column LEDES 98BI V2 legacy dialect, not the 52-field LOC format
+- [`sample-xml21.xml`](./sample-xml21.xml) — simplified well-formed LEDES XML 2.1 subset; not validated against the official LOC XSD
+- [`rejected-before.txt`](./rejected-before.txt) — 2-line rejected sample with 5 local errors and 1 block-billing warning
+- [`corrected-after.txt`](./corrected-after.txt) — auto-fixed 1998B export; 0 errors remain, 1 block-billing warning remains
+- [`validation-report.json`](./validation-report.json) — machine-readable before/after audit
+
+Live copies: [legalbillconvert.com/ledes-1998b-sample-template/](https://legalbillconvert.com/ledes-1998b-sample-template/)
+
+The older 3-line [`sample-ledes-1998b.txt`](./sample-ledes-1998b.txt) remains in this repo as a short handmade example.
