@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ledesxml xmlns="http://www.ledes.org/xml/2.1" version="2.1">
+  <firm>
+    <lf_tax_id>26-8419023</lf_tax_id>
+    <lf_name>Mercer &amp; Vance Litigation LLP</lf_name>
+    <client>
+      <cl_id>ACME-US-01</cl_id>
+      <cl_name>Acme Industrial Holdings, Inc.</cl_name>
+      <invoice>
+        <inv_id>INV-2026-0814</inv_id>
+        <inv_date>20261219</inv_date>
+        <inv_currency>USD</inv_currency>
+        <inv_start_date>20261201</inv_start_date>
+        <inv_end_date>20261219</inv_end_date>
+        <inv_desc>December 2026 Commercial Litigation Services</inv_desc>
+        <inv_total_net_due>5889.50</inv_total_net_due>
+        <matter>
+          <cl_matter_id>MTR-2026-4402</cl_matter_id>
+          <lf_matter_id>2026-0194</lf_matter_id>
+          <matter_name>Acme v. Northstar Supply Chain Dispute</matter_name>
+        </matter>
+        <fee>
+          <line_item_number>1</line_item_number>
+          <charge_date>20261202</charge_date>
+          <tk_id>TK-JMV</tk_id>
+          <tk_name>Mercer, Julian</tk_name>
+          <tk_level>PT</tk_level>
+          <task_code>L120</task_code>
+          <activity_code>A104</activity_code>
+          <units>2.4</units>
+          <rate>575.00</rate>
+          <base_amount>1380.00</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>1380.00</total_amount>
+          <charge_desc>Analyze counterparty breach of supply agreement allegations and indemnification clauses.</charge_desc>
+        </fee>
+        <fee>
+          <line_item_number>2</line_item_number>
+          <charge_date>20261204</charge_date>
+          <tk_id>TK-ERL</tk_id>
+          <tk_name>Lin, Elena</tk_name>
+          <tk_level>AS</tk_level>
+          <task_code>L210</task_code>
+          <activity_code>A103</activity_code>
+          <units>3.6</units>
+          <rate>395.00</rate>
+          <base_amount>1422.00</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>1422.00</total_amount>
+          <charge_desc>Draft answer and affirmative defenses to amended commercial complaint.</charge_desc>
+        </fee>
+        <fee>
+          <line_item_number>3</line_item_number>
+          <charge_date>20261206</charge_date>
+          <tk_id>TK-ERL</tk_id>
+          <tk_name>Lin, Elena</tk_name>
+          <tk_level>AS</tk_level>
+          <task_code>L240</task_code>
+          <activity_code>A102</activity_code>
+          <units>2.2</units>
+          <rate>395.00</rate>
+          <base_amount>869.00</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>869.00</total_amount>
+          <charge_desc>Research Second Circuit precedent on consequential damages limitation under UCC 2-719.</charge_desc>
+        </fee>
+        <fee>
+          <line_item_number>4</line_item_number>
+          <charge_date>20261209</charge_date>
+          <tk_id>TK-JMV</tk_id>
+          <tk_name>Mercer, Julian</tk_name>
+          <tk_level>PT</tk_level>
+          <task_code>L210</task_code>
+          <activity_code>A106</activity_code>
+          <units>0.8</units>
+          <rate>575.00</rate>
+          <base_amount>460.00</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>460.00</total_amount>
+          <charge_desc>Telephone conference with General Counsel regarding affirmative defenses and discovery schedule.</charge_desc>
+        </fee>
+        <fee>
+          <line_item_number>5</line_item_number>
+          <charge_date>20261211</charge_date>
+          <tk_id>TK-SMP</tk_id>
+          <tk_name>Patel, Sonia</tk_name>
+          <tk_level>PL</tk_level>
+          <task_code>L320</task_code>
+          <activity_code>A110</activity_code>
+          <units>3.5</units>
+          <rate>195.00</rate>
+          <base_amount>682.50</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>682.50</total_amount>
+          <charge_desc>Index and Bates-stamp initial purchase order production set (ACME-00001 through ACME-00840).</charge_desc>
+        </fee>
+        <fee>
+          <line_item_number>6</line_item_number>
+          <charge_date>20261214</charge_date>
+          <tk_id>TK-ERL</tk_id>
+          <tk_name>Lin, Elena</tk_name>
+          <tk_level>AS</tk_level>
+          <task_code>L230</task_code>
+          <activity_code>A103</activity_code>
+          <units>1.8</units>
+          <rate>395.00</rate>
+          <base_amount>711.00</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>711.00</total_amount>
+          <charge_desc>Draft joint Rule 26(f) discovery plan and ESI protocol proposal.</charge_desc>
+        </fee>
+        <expense>
+          <line_item_number>7</line_item_number>
+          <charge_date>20261215</charge_date>
+          <expense_code>E112</expense_code>
+          <units>1.0</units>
+          <rate>215.00</rate>
+          <base_amount>215.00</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>215.00</total_amount>
+          <charge_desc>SDNY pro hac vice admission and statutory electronic filing fee.</charge_desc>
+        </expense>
+        <expense>
+          <line_item_number>8</line_item_number>
+          <charge_date>20261217</charge_date>
+          <expense_code>E107</expense_code>
+          <units>1.0</units>
+          <rate>150.00</rate>
+          <base_amount>150.00</base_amount>
+          <discount_amount>0.00</discount_amount>
+          <total_amount>150.00</total_amount>
+          <charge_desc>Courier delivery of courtesy motion binder to Chambers.</charge_desc>
+        </expense>
+      </invoice>
+    </client>
+  </firm>
+</ledesxml>
